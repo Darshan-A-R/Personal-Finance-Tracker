@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Mini Finance</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Mini Finance</h1>
+
+    <div class="card">
+      <form id="form">
+        <input id="desc" placeholder="Description">
+        <input id="amount" type="number" step="0.01" placeholder="Amount">
+        <select id="type">
+          <option value="expense">Expense</option>
+          <option value="income">Income</option>
+        </select>
+        <button type="submit">Add</button>
+      </form>
+    </div>
+
+    <div class="card summary">
+      <div><strong>Balance</strong><div id="balance">₹0.00</div></div>
+      <div><strong>Income</strong><div id="income">₹0.00</div></div>
+      <div><strong>Expense</strong><div id="expense">₹0.00</div></div>
+    </div>
+
+    <div class="card">
+      <h3>Transactions</h3>
+      <ul id="list"></ul>
+      <div style="margin-top:8px">
+        <button id="clear">Clear All</button>
+      </div>
+    </div>
+
+    <div class="small">Very small tracker — add a description, amount and type. Click X to delete an entry.</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
